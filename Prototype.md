@@ -52,6 +52,7 @@ The app will remind with 24h in advance about supplies that are about to expire 
 - MongoDb (mongoose)
 - TypeScript
 - Cron System (agenda/bull/etc)
+  - Lambdas executed periodically at 00:00:00
 - Telegram Bot
 - Docker
 - Next.js
